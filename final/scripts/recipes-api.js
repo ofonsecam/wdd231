@@ -1,3 +1,5 @@
+const DATA_URL = 'data/recipes.json';
+
 /**
  * Fatches the recipe catalog asynchronously from the local JSON source.
  * Uses try... catch for error handling and validates HTTP response status.
