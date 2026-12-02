@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Guide Request Confirmed | Savor &amp; Lean</title>
+    <meta name="description" content="Confirmation and summary of your personalized Savor &amp; Lean high-protein whole-food meal guide request.">
+    <meta name="author" content="Oscar Eduardo Fonseca Moreno">
+
+    <!-- Open Graph Social Metadata -->
+    <meta property="og:title" content="Custom Guide Request Confirmed | Savor &amp; Lean">
+    <meta property="og:description" content="Review your submitted nutrition targets and culinary preferences on Savor &amp; Lean.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ofonsecam.github.io/wdd231/final/thank-you.html">
+    <meta property="og:image" content="https://ofonsecam.github.io/wdd231/final/images/hero-bowl.svg">
+
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/form.css">
+    <script type="module" src="scripts/main.js"></script>
+    <script type="module" src="scripts/form-result.js"></script>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="header-inner">
+        <a href="index.html" class="brand">
+            <img src="images/favicon.svg" alt="Savor and Lean Logo" width="36" height="36">
+            <span class="brand-title">Savor &amp; Lean</span>
+        </a>
+
+        <button id="nav-button" class="hamburger" type="button" aria-label="Toggle navigation menu" aria-expanded="false"></button>
+
+        <nav id="nav-bar" class="navigation" aria-label="Primary Navigation">
+            <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="recipes.html">Recipes &amp; Macros</a></li>
+            <li><a href="custom-plan.html">Custom Guide</a></li>
+            </ul>
+        </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="summary-card" aria-labelledby="confirmation-heading">
+            <span class="eyebrow">Request Received</span>
+            <h1 id="confirmation-heading">Your Custom Savor &amp; Lean Profile</h1>
+            <p>Thank you for submitting your nutrition targets. Below is the structured summary generated from your form parameters:</p>
+
+            <div id="submission-details" aria-live="polite">
+                <p>Loading your submitted preferences...</p>
+            </div>
+
+            <div class="hero-actions">
+                <a href="recipes.html" class="btn btn-primary">Build Your Day in Recipes</a>
+                <a href="custom-plan.html" class="btn btn-outline">Edit Preferences</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+        <div class="footer-meta">
+            <p>&copy; <span id="currentyear"></span> Savor &amp; Lean | Oscar Eduardo Fonseca Moreno | WDD 231</p>
+            <p id="lastModified"></p>
+        </div>
+        <div class="footer-links">
+            <a href="attributions.html">Attributions</a>
+            <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" id="video-demo-link">Project Video Demo</a>
+        </div>
+        </div>
+    </footer>
+</body>
+</html>

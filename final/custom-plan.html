@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request a Custom Whole-Food Meal Guide | Savor &amp; Lean</title>
+    <meta name="description" content="Submit your daily protein goals, cooking equipment preferences, and dietary needs to generate a personalized Savor &amp; Lean meal guide.">
+    <meta name="author" content="Oscar Eduardo Fonseca Moreno">
+
+    <!-- Open Graph Social Metadata -->
+    <meta property="og:title" content="Request a Custom Whole-Food Meal Guide | Savor &amp; Lean">
+    <meta property="og:description" content="Customize your high-protein whole-food roadmap based on your schedule, kitchen setup, and fat-loss goals.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ofonsecam.github.io/wdd231/final/custom-plan.html">
+    <meta property="og:image" content="https://ofonsecam.github.io/wdd231/final/images/hero-bowl.svg">
+
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/form.css">
+    <script type="module" src="scripts/main.js"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+        <a href="index.html" class="brand">
+            <img src="images/favicon.svg" alt="Savor and Lean Logo" width="36" height="36">
+            <span class="brand-title">Savor &amp; Lean</span>
+        </a>
+
+        <button id="nav-button" class="hamburger" type="button" aria-label="Toggle navigation menu" aria-expanded="false"></button>
+
+        <nav id="nav-bar" class="navigation" aria-label="Primary Navigation">
+            <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="recipes.html">Recipes &amp; Macros</a></li>
+            <li class="current"><a href="custom-plan.html" aria-current="page">Custom Guide</a></li>
+            </ul>
+        </nav>
+        </div>
+    </header>
+    
+    <main id="main-content">
+        <section class="page-intro">
+            <h1>Request a Custom Whole-Food Meal</h1>
+            <p>Tell us your daily protein target, cooking setup, and dietary preferences. Submit the form to generate your personalized Savor &amp; Lean summary.</p>
+        </section>
+
+       <div class="form-layout">
+            <form class="plan-form" action="thank-you.html" method="get">
+                <fieldset class="form-fieldset">
+                    <legend>1. Contact &amp; Nutrition Targets</legend>
+
+                    <div class="field-group">
+                        <label for="full-name">Full Name <span class="required-mark" aria-hidden="true">*</span></label>
+                        <input type="text" id="full-name" name="fullName" required autocomplete="name" placeholder="e.g., Alex Rivera">
+                    </div>
+
+                    <div class="field-group">
+                        <label for="email">Email Address <span class="required-mark" aria-hidden="true">*</span></label>
+                        <input type="email" id="email" name="email" required autocomplete="email" placeholder="alex@example.com">
+                    </div>
+
+                    <div class="field-group">
+                        <label for="primary-goal">Primary Nutrition Goal <span class="required-mark" aria-hidden="true">*</span></label>
+                        <select id="primary-goal" name="primaryGoal" required>
+                            <option value="" disabled selected>Select your primary goal...</option>
+                            <option value="Sustainable Fat Loss">Sustainable Fat Loss</option>
+                            <option value="Lean Muscle Maintenance">Lean Muscle Maintenance</option>
+                            <option value="High-Energy Body Recomposition">High-Energy Body Recomposition</option>
+                            <option value="Whole-Food Meal Prep Consistency">Whole-Food Meal Prep Consistency</option>
+                        </select>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="daily-protein">Target Daily Protein (grams) <span class="required-mark" aria-hidden="true">*</span></label>
+                        <input type="number" id="daily-protein" name="dailyProtein" min="60" max="300" step="5" required placeholder="e.g., 150">
+                    </div>
+                </fieldset>
+
+                <fieldset class="form-fieldset">
+                    <legend>2. Kitchen Setup &amp; Dietary Style</legend>
+
+                    <div class="field-group">
+                        <label for="prep-window">Preferred Cooking Method <span class="required-mark" aria-hidden="true">*</span></label>
+                        <select id="prep-window" name="prepWindow" required>
+                            <option value="" disabled selected>Choose how you cook most meals...</option>
+                            <option value="Stovetop Skillet Only (Under 20 mins)">Stovetop Skillet Only (Under 20 mins)</option>
+                            <option value="Batch Prep (2 Sessions per Week)">Batch Prep (2 Sessions per Week)</option>
+                            <option value="No-Cook &amp; Quick Assembly">No-Cook &amp; Quick Assembly</option>
+                        </select>
+                    </div>
+
+                    <div class="radio-group" role="radiogroup" aria-labelledby="diet-style-label">
+                        <span id="diet-style-label" style="font-weight: 700; font-size: 0.92rem;">Dietary Preference</span>
+                        <label class="choice-label">
+                            <input type="radio" name="dietaryStyle" value="Omnivore Whole Food" checked>
+                            Omnivore Whole Food
+                        </label>
+                        <label class="choice-label">
+                            <input type="radio" name="dietaryStyle" value="Dairy-Free High Protein">
+                            Dairy-Free High Protein
+                        </label>
+                        <label class="choice-label">
+                            <input type="radio" name="dietaryStyle" value="Plant-Forward / Pescatarian">
+                            Plant-Forward / Pescatarian
+                        </label>
+                    </div>
+                </fieldset>
+
+                <fieldset class="form-fieldset">
+                    <legend>3. Priority Focus Areas &amp; Notes</legend>
+
+                    <div class="checkbox-group" role="group" aria-labelledby="focus-areas-label">
+                        <span id="focus-areas-label" style="font-weight: 700; font-size: 0.92rem;">Select Focus Areas (Optional)</span>
+                        <label class="choice-label">
+                            <input type="checkbox" name="focusAreas" value="High-Volume Breakfasts">
+                            High-Volume Breakfasts
+                        </label>
+                        <label class="choice-label">
+                            <input type="checkbox" name="focusAreas" value="20-Minute Skillet Dinners">
+                            20-Minute Skillet Dinners
+                        </label>
+                        <label class="choice-label">
+                            <input type="checkbox" name="focusAreas" value="Guilt-Free Protein Desserts">
+                            Guilt-Free Protein Desserts
+                        </label>
+                        <label class="choice-label">
+                            <input type="checkbox" name="focusAreas" value="Budget-Friendly Grocery Swaps">
+                            Budget-Friendly Grocery Swaps
+                        </label>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="notes">Additional Kitchen Notes or Ingredient Exclusions</label>
+                        <textarea id="notes" name="notes" rows="4" placeholder="List any ingredients you prefer to exclude or appliances you use..."></textarea>
+                    </div>
+                </fieldset>
+
+                <button type="submit" class="btn btn-accent">Generate My Custom Guide Summary</button>
+
+            </form>
+
+            <aside class="form-sidebar" aria-labelledby="sidebar-heading">
+                <h2 id="sidebar-heading">What Your Guide Includes</h2>
+                <ul class="checklist">
+                    <li>Calorie-density meal templates matched to your daily protein target.</li>
+                    <li>Stovetop-friendly recipes requiring minimal prep equipment.</li>
+                    <li>Smart ingredient substitutions tailored to your dietary preference.</li>
+                    <li>Direct pairing with the interactive Daily Macro Builder catalog.</li>
+                </ul>
+                <a href="recipes.html" class="btn btn-outline">Browse Recipe Catalog First</a>
+            </aside>
+       </div> 
+    </main>
+    <footer class="site-footer">
+        <div class="footer-inner">
+        <div class="footer-meta">
+            <p>&copy; <span id="currentyear"></span> Savor &amp; Lean | Oscar Eduardo Fonseca Moreno | WDD 231</p>
+            <p id="lastModified"></p>
+        </div>
+        <div class="footer-links">
+            <a href="attributions.html">Attributions</a>
+            <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" id="video-demo-link">Project Video Demo</a>
+        </div>
+        </div>
+    </footer>
+</body>
+</html>
