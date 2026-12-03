@@ -3,37 +3,88 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Resource Attributions | Savor &amp; Lean</title>
-  <meta name="description" content="Content, typography, and graphic asset attributions for the Savor &amp; Lean WDD 231 project.">
-  <meta name="author" content="Oscar Eduardo Fonseca Moreno">
+  <title>Resource Attributions &amp; Sources | Savor &amp; Lean</title>
+  <meta name="description" content="Review the typography, custom vector graphics, and USDA nutritional reference sources used to build the Savor &amp; Lean project.">
+  <meta name="author" content="Oscar Fonseca ">
+
+  <!-- Open Graph Social Metadata -->
+  <meta property="og:title" content="Resource Attributions &amp; Sources | Savor &amp; Lean">
+  <meta property="og:description" content="Typography, custom SVG graphics, and USDA nutritional reference sources for the Savor &amp; Lean WDD 231 project.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ofonsecam.github.io/wdd231/final/attributions.html">
+  <meta property="og:image" content="https://ofonsecam.github.io/wdd231/final/images/hero-bowl.svg">
+
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/home.css">
+  <script type="module" src="scripts/main.js"></script>
 </head>
 <body>
-  <header>
-    <h1>Resource Attributions</h1>
-    <p><a href="index.html">&larr; Back to Savor &amp; Lean Home</a></p>
-  </header>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <main>
-    <section>
-      <h2>Typography &amp; Icons</h2>
-      <ul>
-        <li><strong>Fraunces &amp; Plus Jakarta Sans Fonts:</strong> Served via Google Fonts under the SIL Open Font License.</li>
-        <li><strong>Brand Favicon &amp; Hero Bowl Illustration:</strong> Custom SVG vector artwork created originally by Oscar Eduardo Fonseca Moreno for Savor &amp; Lean.</li>
-      </ul>
-    </section>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="brand">
+          <img src="images/favicon.svg" alt="Savor and Lean Logo" width="36" height="36">
+          <span class="brand-title">Savor &amp; Lean</span>
+        </a>
 
-    <section>
-      <h2>Nutritional &amp; Culinary Data</h2>
-      <ul>
-        <li><strong>Macronutrient &amp; Calorie Estimates:</strong> Calculated using standard whole-food reference values from the USDA FoodData Central database (fdc.nal.usda.gov).</li>
-        <li><strong>Recipe Formulations &amp; Copywriting:</strong> Original culinary recipes and nutrition summaries authored by Oscar Eduardo Fonseca Moreno.</li>
-      </ul>
-    </section>
-  </main>
+        <button id="nav-button" class="hamburger" type="button" aria-label="Toggle navigation menu" aria-expanded="false"></button>
 
-  <footer>
-    <p>&copy; 2026 Oscar Eduardo Fonseca Moreno | WDD 231 Final Project</p>
-  </footer>
+        <nav id="nav-bar" class="navigation" aria-label="Primary Navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="recipes.html">Recipes &amp; Macros</a></li>
+            <li><a href="custom-plan.html">Custom Guide</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="section-block">
+        <div class="section-header">
+          <h1>Resource Attributions</h1>
+          <p>References for typography, vector artwork, and nutritional calculations used across Savor &amp; Lean.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="pillar-tag">Typography</span>
+            <h2>Google Fonts</h2>
+            <p>Fraunces and Plus Jakarta Sans typefaces are served via Google Fonts under the SIL Open Font License.</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-tag">Visual Assets</span>
+            <h2>Original Vector Artwork</h2>
+            <p>The brand favicon and hero meal bowl illustration were created originally as custom SVG assets by Oscar Eduardo Fonseca Moreno.</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-tag">Nutrition Data</span>
+            <h2>USDA FoodData Central</h2>
+            <p>Macronutrient and calorie estimates are calculated using standard whole-food reference values from USDA FoodData Central (fdc.nal.usda.gov).</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-meta">
+          <p>&copy; <span id="currentyear"></span> Savor &amp; Lean | Oscar Eduardo Fonseca Moreno | WDD 231</p>
+          <p id="lastModified"></p>
+        </div>
+        <div class="footer-links">
+          <a href="attributions.html">Attributions</a>
+          <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" id="video-demo-link">Project Video Demo</a>
+        </div>
+      </div>
+    </footer>
 </body>
 </html>
