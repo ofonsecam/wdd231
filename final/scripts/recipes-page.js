@@ -89,10 +89,10 @@ function renderFilteredRecipes() {
           </div>
         </div>
         <div class="card-actions">
-          <button type="button" class="btn btn-outline view-recipe-btn" data-id="${recipe.id}">
+          <button type="button" class="action-btn action-outline view-recipe-btn" data-id="${recipe.id}">
             View Recipe
           </button>
-          <button type="button" class="btn btn-primary add-plan-btn" data-id="${recipe.id}">
+          <button type="button" class="action-btn action-primary add-plan-btn" data-id="${recipe.id}">
             + Add to Day
           </button>
         </div>
@@ -212,8 +212,8 @@ function openRecipeModal(recipe) {
     </div>
 
     <div class="modal-footer">
-      <button type="button" class="btn btn-outline" id="close-modal-btn">Close</button>
-      <button type="button" class="btn btn-accent" id="modal-add-plan-btn">+ Add to Daily Plan</button>
+      <button type="button"class="action-btn action-outline" id="close-modal-btn">Close</button>
+      <button type="button" class="action-btn action-accent" id="modal-add-plan-btn"+ Add to Daily Plan</button>
     </div>
   `;
 

@@ -192,7 +192,7 @@ h2 {
 }
 
 /* Shared Buttons */
-.btn {
+.action-btn {
   display: inline-block;
   padding: 0.75rem 1.35rem;
   border-radius: 8px;
@@ -206,31 +206,31 @@ h2 {
   transition: background-color 0.2s ease, transform 0.1s ease;
 }
 
-.btn-primary {
+.action-primary {
   background-color: var(--primary-color);
   color: #FFFFFF;
 }
 
-.btn-primary:hover {
+.action-primary:hover {
   background-color: var(--primary-dark);
 }
 
-.btn-accent {
+.action-accent {
   background-color: var(--accent-color);
   color: #FFFFFF;
 }
 
-.btn-accent:hover {
+.action-accent:hover {
   background-color: var(--accent-dark);
 }
 
-.btn-outline {
+.action-outline {
   background-color: var(--surface-color);
   color: var(--primary-color);
   border-color: var(--primary-color);
 }
 
-.btn-outline:hover {
+.action-outline:hover {
   background-color: var(--surface-muted);
 }
 
